@@ -1,7 +1,7 @@
 ## Contact us
 Questions, problems, feature requests, or anything about your data — email us and a human will reply.
 
-[app.support@cdpconsultant.com](mailto:app.support@cdpconsultant.com)
+[support@cdpconsultant.com](mailto:support@cdpconsultant.com)
 
 We aim to reply within 2 business days. If you're reporting a bug, it helps to include your macOS or iOS version, the app version (shown in the app footer), and what you were doing when it happened.
 
