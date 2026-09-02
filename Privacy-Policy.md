@@ -79,4 +79,4 @@ If we change this policy we'll update the date at the top of this page and, for 
 ## Contact
 Questions about this policy or about your data:
 
-[app.support@cdpconsultant.com](mailto:app.support@cdpconsultant.com)
+[support@cdpconsultant.com](mailto:support@cdpconsultant.com)
